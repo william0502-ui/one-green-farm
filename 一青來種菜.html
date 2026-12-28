@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#315b43">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="一青來種菜">
-<title>一青來種菜｜農民需求與民眾互助媒合平台</title>
+<meta name="apple-mobile-web-app-title" content="湖東揪作伴">
+<title>湖東揪作伴｜農民需求與民眾互助媒合平台</title>
 <link id="appIconLink" rel="icon" type="image/svg+xml" href="">
 <link id="appleIconLink" rel="apple-touch-icon" href="">
 <link id="manifestLink" rel="manifest" href="">
@@ -209,7 +209,7 @@ footer p{color:#dce9d5}
 <body>
 
 <nav>
- <div class="logo">🌱 一青來種菜</div>
+ <div class="logo">🌱 湖東揪作伴</div>
  <div class="nav-links">
   <a href="#about">理念</a>
   <a href="#process">媒合流程</a>
@@ -221,7 +221,7 @@ footer p{color:#dce9d5}
 
 <header class="hero">
  <div>
-  <div class="eyebrow">ONE GREEN · FARMER &amp; COMMUNITY</div>
+  <div class="eyebrow">HUDONG · FARMER &amp; COMMUNITY</div>
   <h1>讓農民需求被看見，<br>讓每雙手都能接住土地。</h1>
   <p>農民可隨時上傳農忙與農園協助需求，一般民眾可自由瀏覽提案並報名幫忙，雙方直接看見聯絡資訊，讓善意與收穫在土地上發芽。</p>
   <div class="hero-actions">
@@ -271,7 +271,7 @@ footer p{color:#dce9d5}
 <section class="demo section" id="app">
  <div class="wrap">
   <div class="eyebrow">INTERACTIVE PLATFORM</div>
-  <h2>一青來種菜｜農民提案與民眾報名平台</h2>
+  <h2>湖東揪作伴｜農民提案與民眾報名平台</h2>
   <p class="sub">切換不同身分分頁，體驗農民上傳需求、民眾瀏覽報名，以及雙方查看聯絡資訊的完整流程。</p>
 
   <div class="sync-bar">
@@ -622,12 +622,12 @@ footer p{color:#dce9d5}
  <div class="card" style="background:#e8eedc;text-align:center;padding:40px">
   <div class="icon">🌾</div>
   <h2>讓民眾走進農田，讓每一份互助在土地上發芽。</h2>
-  <p>一青來種菜，從湖東社區出發，串聯在地農民與熱心民眾，打造互助、透明、有溫度的農村生活圈。</p>
+  <p>湖東揪作伴，從湖東社區出發，串聯在地農民與熱心民眾，打造互助、透明、有溫度的農村生活圈。</p>
  </div>
 </section>
 
 <footer>
- <div style="font-size:25px;font-weight:bold">🌱 一青來種菜</div>
+ <div style="font-size:25px;font-weight:bold">🌱 湖東揪作伴</div>
  <p>農民需求上傳 × 民眾報名幫忙 × 雙方聯絡媒合平台</p>
  <small>湖東社區農事互助 APP 改良版原型</small>
 </footer>
@@ -636,7 +636,7 @@ footer p{color:#dce9d5}
 <div class="modal-backdrop hidden" id="mobileGuideModal" role="dialog" aria-modal="true" aria-labelledby="mobileGuideTitle">
  <div class="modal-card">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
-   <h3 id="mobileGuideTitle">📱 在手機上使用「一青來種菜」</h3>
+   <h3 id="mobileGuideTitle">📱 在手機上使用「湖東揪作伴」</h3>
    <button type="button" class="btn light xs" onclick="closeModal('mobileGuideModal')">✕ 關閉</button>
   </div>
   <div id="mobileGuideBody" style="margin-top:12px;font-size:14px"></div>
@@ -787,8 +787,8 @@ function setupPwaMeta(){
  if(appleIcon) appleIcon.href = iconUrl;
  if(manifestLink && location.protocol.startsWith("http")){
   const manifest = {
-   name: "一青來種菜｜農民需求與民眾互助平台",
-   short_name: "一青來種菜",
+   name: "湖東揪作伴｜農民需求與民眾互助平台",
+   short_name: "湖東揪作伴",
    start_url: ".",
    display: "standalone",
    background_color: "#f7f4e9",
@@ -1581,7 +1581,7 @@ function exportData(){
  const url = URL.createObjectURL(blob);
  const a = document.createElement("a");
  a.href = url;
- a.download = "一青來種菜_資料備份.json";
+ a.download = "湖東揪作伴_資料備份.json";
  a.click();
  URL.revokeObjectURL(url);
  showToast("已匯出 JSON 資料備份！");
