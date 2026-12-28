@@ -379,7 +379,7 @@ def start_server(preferred_port=8080):
 
     ips = get_lan_ips()
     print("=" * 56)
-    print("  一青來種菜｜手機與電腦同步伺服器已啟動！")
+    print("  湖東揪作伴｜手機與電腦同步伺服器已啟動！")
     print("=" * 56)
     print(f"  本機電腦開啟： http://localhost:{httpd.server_port}")
     if ips:
